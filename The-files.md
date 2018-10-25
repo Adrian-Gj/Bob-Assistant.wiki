@@ -28,4 +28,8 @@ The two optional files are used the for expansion of Bob's capabilities.
 
 The ".commands.bob" file holds the data of commands you can ask bob to do. These can be added manually or by asking bob:
 
-`_to do "name of command" do "the command you will run"_`
+`to do "name of command" do "the command you will run"`
+
+The ".dynamics.bob" file holds data that will be added to "info.bob" every time you are prompted to enter the next command. That data can be 'dynamic' in the sense that the values of the data can change over time (e.g. `what is the time` will always change based on the time of day). 
+
+".dynamics.bob" can only be edited by manually editing the file.
